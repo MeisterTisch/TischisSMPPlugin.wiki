@@ -4,6 +4,6 @@ Feel free to look around here and in my code, but please, if you think it's stup
 But that's not the only reason! This plugin will be used for _Craft Mining_, a SMP-Server project of some friends of mine.
 
 ## Important links:
-- Commands list
+- [Commands list](https://github.com/MeisterTisch/TischisSMPPlugin/wiki/Commands)
 - Class explaination
 
