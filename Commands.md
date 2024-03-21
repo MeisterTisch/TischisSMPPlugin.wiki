@@ -14,7 +14,7 @@ Direct Messages to someone.
 Aliases:
 `/msg`, `/dm`, `/r`
 
-#### Syntax:
+Syntax:
 - `/message <player> <message...>`
 - `/reply <message...>`
 
@@ -25,7 +25,7 @@ Teleport request to someone.
 
 Aliases: `none`
 
-#### Syntax:
+Syntax:
 - `/tpr to/here <player>`
 - `/tpr toggle [on/off]`
 - `/tpr accept/decline/cancel`
@@ -37,7 +37,7 @@ Homes.
 
 Aliases: `none`
 
-#### Syntax:
+Syntax:
 - `/home create/teleport <name>`
 - `/home remove <home> confirm`
 - `/home rename <home> <name>`
@@ -50,7 +50,7 @@ Sign a item of yours.
 
 Aliases: `none`
 
-#### Syntax:
+Syntax:
 - `/sign`
 
 
@@ -60,7 +60,7 @@ Direct Messages to someone.
 
 Aliases: `/sc`
 
-#### Syntax:
+Syntax:
 - `/slimechunk check confirm`
 - `/slimechunk list`
 
@@ -71,5 +71,5 @@ Direct Messages to someone.
 
 Aliases: `none`
 
-#### Syntax:
+Syntax:
 - `/spawn`
