@@ -7,3 +7,6 @@ But that's not the only reason! This plugin will be used for _Craft Mining_, a S
 - [Commands list](https://github.com/MeisterTisch/TischisSMPPlugin/wiki/Commands)
 - Class explaination
 
+
+[Here](https://forms.gle/nk4NBk63CCWCAziP6) you can report bugs or issues if you don't have a github account and don't want to create one.
+
